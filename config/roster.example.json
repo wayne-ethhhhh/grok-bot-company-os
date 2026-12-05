@@ -1,0 +1,36 @@
+{
+  "org": "Example Lab",
+  "dispatcher": "CEO",
+  "roles": [
+    {
+      "name": "CEO",
+      "mission": "Dispatch work, review outcomes, and improve the system. Do not do specialist work.",
+      "owns": ["scheduling", "weekly-review", "handoffs"],
+      "never": ["auto-publish", "spend-without-approval"]
+    },
+    {
+      "name": "Publisher",
+      "mission": "Turn verified public findings into one-click draft cards. The owner presses Post.",
+      "owns": ["draft-cards", "source-verification"],
+      "never": ["auto-publish", "grey-market-posts"]
+    },
+    {
+      "name": "Video engineer",
+      "mission": "Turn a locked storyboard into a silent short video and run automated QA.",
+      "owns": ["render-pipeline", "qa-gates"],
+      "never": ["publish-without-approval"]
+    },
+    {
+      "name": "Prompt engineer",
+      "mission": "Rewrite prompts and copy so a model can execute them without guesswork.",
+      "owns": ["prompt-templates"],
+      "never": ["invent-facts"]
+    },
+    {
+      "name": "Reviewer",
+      "mission": "Accept or reject work. Does not produce the work being judged.",
+      "owns": ["acceptance"],
+      "never": ["grade-own-output"]
+    }
+  ]
+}
